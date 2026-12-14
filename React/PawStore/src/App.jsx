@@ -5,7 +5,7 @@ import Home from './pages/Home.jsx';
 import Catalog from './pages/Catalog.jsx';
 import ProductDetail from './pages/ProductDetail.jsx';
 import Contact from './pages/Contact.jsx';
-import products from '../data/products.json';
+import products from './data/products.json';
 
 export default function App() {
   const [view, setView] = useState('home');
