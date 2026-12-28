@@ -1,0 +1,7 @@
+dist
+build
+coverage
+node_modules
+**/*.html
+data/products.json
+package-lock.json
