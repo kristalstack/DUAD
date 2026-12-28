@@ -508,3 +508,7 @@ Corresponde íntegramente al prompt de la sección **Prompt utilizado**, incluid
 **Verificación del resultado final:** Se comprobó que el reporte completo es JSON válido, que contiene 50 reseñas únicas en el orden del CSV y un diccionario de resumen, que todas las categorías son válidas y que las evidencias corresponden literalmente a sus reseñas. Las cantidades de las categorías suman 50, los porcentajes suman 100 y las recomendaciones coinciden con el CSV. La clasificación de la intensidad del sentimiento sigue siendo una interpretación cualitativa; otros lectores podrían asignar una categoría cercana a algunas reseñas ambiguas.
 
 **Nota metodológica:** Los borradores y su revisión se realizaron dentro de una misma sesión de ChatGPT; no fueron ejecuciones independientes en conversaciones nuevas. Los delimitadores Markdown de la sección de resultados sirven únicamente para mostrar el JSON dentro de este archivo.
+
+## Validación técnica
+
+El reporte contiene 50 reseñas individuales y un diccionario adicional de resumen general. Se verificaron la sintaxis JSON, la correspondencia de las evidencias textuales y la consistencia de las cantidades y porcentajes.
