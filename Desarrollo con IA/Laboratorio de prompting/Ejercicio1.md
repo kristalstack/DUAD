@@ -84,3 +84,7 @@ Corresponde íntegramente al prompt de la sección **Prompt utilizado**. En luga
 **Verificación del resultado final:** La salida contiene un único elemento raíz, los cinco elementos obligatorios en el orden solicitado y los tres personajes que aparecen en la narración. El XML se puede procesar correctamente y el cuento cumple la extensión y el argumento solicitados. No se necesitaron más correcciones.
 
 **Nota metodológica:** Los borradores y su revisión se realizaron dentro de una misma sesión de ChatGPT; no fueron ejecuciones independientes en conversaciones nuevas. Los delimitadores Markdown de la sección de resultados sirven únicamente para mostrar el XML dentro de este archivo.
+
+## Validación técnica
+
+El resultado final contiene 235 palabras narrativas, tres personajes y las cinco secciones solicitadas. Se verificó que el XML está bien formado.
